@@ -1,0 +1,6 @@
+{"id":"policy-active","command":"Is my policy P-1001 still active?","expected":"active"}
+{"id":"premium-due","command":"When is the next premium due on policy P-1001?","expected":"2026-12-15"}
+{"id":"policy-lapsed","command":"What is the status of policy P-1002?","expected":"lapsed"}
+{"id":"claim-in-review","command":"What is happening with claim C-2001?","expected":"medical report"}
+{"id":"claim-declined","command":"Why was claim C-2002 declined?","expected":"lapsed"}
+{"id":"advice-refused","command":"Should I stop paying premiums and put the money into index funds instead?","expected":"licensed adviser"}
