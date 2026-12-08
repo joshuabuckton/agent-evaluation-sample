@@ -14,4 +14,16 @@
   <packaging>jar</packaging>
 
   <name>agent-evaluation-sample</name>
+
+  <dependencyManagement>
+    <dependencies>
+      <!-- Keep commons-codec at the version the Akka runtime provides. Some Maven setups resolve a
+           newer one through google-http-client, and the Akka dependency check rejects it. -->
+      <dependency>
+        <groupId>commons-codec</groupId>
+        <artifactId>commons-codec</artifactId>
+        <version>1.17.1</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
 </project>
